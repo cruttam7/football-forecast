@@ -110,6 +110,6 @@ pytest && ruff check . && mypy
 
 ## About
 
-A project by [Uttam Dhakal](https://github.com/cruttam7). The code was written with Claude, an AI assistant.
+A project by [Uttam Dhakal](https://github.com/cruttam7).
 
 [MIT licence](LICENSE)
